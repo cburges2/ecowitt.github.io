@@ -33,8 +33,9 @@
       "15":  "<i class=\"ewi-temperature\"></i> ${temperature} &deg;F",
       "15B": "<i class=\"ewi-temperature\"></i> ${temperature} &deg;F<br><i class=\"ewi-batt${batteryIcon}\"></i> ${battery} %",
       "16": "<i class=\"ewi-temperature\"></i> ${temperature} &deg;F<br><i class=\"ewi-humidity\"></i> ${humidity} %<br><i class=\"ewi-wind${windCompass}\"></i> ${windSpeed} mph ${windCompass}",
-      "17": "<i class=\"ewi-rain\"></i> Hourly: ${rainHourly} in<br>Daily: ${rainDaily} in<br>Weekly: ${rainWeekly} in"
-    },
+      "17": "<i class=\"ewi-rain\"></i> Hourly: ${rainHourly} in<br>Daily: ${rainDaily} in<br>Weekly: ${rainWeekly} in"},
+      "18": "<i class=\"wi wi-snow\"></i> Hourly: ${snowHourly} in<br>Daily: ${snowDaily} in<br>Weekly: ${snowWeekly} in"},
+
     "templatesMetric": {
       "0":  "<i class=\"ewi-temperature\"></i> ${temperature} &deg;C<br><i class=\"ewi-humidity\"></i> ${humidity} %",
       "0B": "<i class=\"ewi-temperature\"></i> ${temperature} &deg;C<br><i class=\"ewi-humidity\"></i> ${humidity} %<br><i class=\"ewi-batt${batteryIcon}\"></i> ${battery} %",
